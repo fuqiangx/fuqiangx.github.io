@@ -13,35 +13,3 @@
     
   </channel>
 </rss>
-li/index.xml" rel="self" type="application/rss+xml" />
-    
-    
-    <item>
-      <title>Progressive self-supervised learning for CASSI computational spectral cameras</title>
-      <link>https://fuqiangx.github.io/publication/mei2024progressive/</link>
-      <pubDate>Wed, 18 Sep 2024 00:00:00 +0000</pubDate>
-      
-      <guid>https://fuqiangx.github.io/publication/mei2024progressive/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Extended Depth-of-Field Projector using Learned Diffractive Optics</title>
-      <link>https://fuqiangx.github.io/publication/li2023extended/</link>
-      <pubDate>Sat, 25 Mar 2023 00:00:00 +0000</pubDate>
-      
-      <guid>https://fuqiangx.github.io/publication/li2023extended/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Multispectral Illumination Estimation using Deep Unrolling Network</title>
-      <link>https://fuqiangx.github.io/publication/li2021multispectral/</link>
-      <pubDate>Mon, 11 Oct 2021 00:00:00 +0000</pubDate>
-      
-      <guid>https://fuqiangx.github.io/publication/li2021multispectral/</guid>
-      <description></description>
-    </item>
-    
-  </channel>
-</rss>
